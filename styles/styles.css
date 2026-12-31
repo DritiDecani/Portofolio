@@ -649,4 +649,205 @@ section {
   transform: translate(-50%, -50%);
   font-weight: 800;
   font-size: 6.3rem;
-}/*# sourceMappingURL=styles.css.map */
+}
+
+.timeline a {
+  color: var(--color-secondary);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.project-card,
+.course-list article {
+  background-color: var(--color-grey-5);
+  border-radius: 15px;
+  padding: 1.5rem 1.6rem;
+}
+
+.project-kicker {
+  color: var(--color-secondary);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+}
+
+.project-card h3,
+.course-list h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.course-list h3 span,
+.project-card p,
+.course-list p {
+  color: var(--color-grey-2);
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.project-card p,
+.course-list p {
+  margin: 0.6rem 0 1rem;
+}
+
+.project-card a,
+.course-list a {
+  color: var(--color-secondary);
+}
+
+.course-title {
+  margin-top: 2.5rem;
+}
+
+.course-list {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (max-width: 1100px) {
+  section {
+    padding: 3rem 7rem;
+  }
+
+  .project-grid,
+  .about-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-container {
+    grid-gap: 2rem;
+  }
+
+  .about-container .left-about {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  /* Bottom padding keeps content clear of the fixed navigation bar */
+  section {
+    padding: 2rem 1.25rem 7rem;
+  }
+
+  .header-content,
+  .about-container .right-about,
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .header-content {
+    height: auto;
+  }
+
+  .header-content .left-header .image {
+    width: 100%;
+    height: 320px;
+    margin: 2rem 1.25rem 0;
+  }
+
+  .header-content .right-header {
+    padding: 2rem 1.25rem 7rem;
+  }
+
+  .header-content .right-header .name {
+    font-size: 2rem;
+  }
+
+  .main-title h2 {
+    font-size: 2.2rem;
+  }
+
+  .main-title h2 .bg-text {
+    font-size: 2.8rem;
+  }
+
+  .about-container .left-about h4,
+  .contact-content-con .left-contact h4 {
+    font-size: 1.5rem;
+  }
+
+  .about-container .left-about p {
+    padding: 1rem 0;
+  }
+
+  /* Room for the icons that hang off the timeline's left edge */
+  .timeline {
+    margin-left: 1.75rem;
+  }
+
+  .timeline .timeline-item {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-content-con {
+    flex-direction: column;
+  }
+
+  .contact-content-con .right-contact {
+    margin-left: 0;
+  }
+
+  .contact-content-con .right-contact .i-c-2 {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .contact-content-con .right-contact .i-c-2 :last-child {
+    margin-left: 0;
+  }
+
+  .controls {
+    top: auto;
+    right: 0;
+    bottom: 0.75rem;
+    left: 0;
+    flex-direction: row;
+    gap: 0.75rem;
+    transform: none;
+    pointer-events: none;
+  }
+
+  .control {
+    width: 48px;
+    height: 48px;
+    margin: 0;
+    pointer-events: auto;
+  }
+
+  /* Scrolls with the page so it never passes over headings */
+  .theme-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* Keeps the centered titles clear of the theme button */
+@media (max-width: 374px) {
+  .main-title h2 {
+    font-size: 1.8rem;
+  }
+
+  .main-title h2 .bg-text {
+    font-size: 2.3rem;
+  }
+
+  .theme-btn {
+    top: 0.5rem;
+    right: 0.5rem;
+  }
+}
